@@ -1,0 +1,29 @@
+/* ===== CATEGORY STRIP ===== */
+.rd-category-strip {
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  gap: 50px;
+  overflow-x: auto;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.rd-category-item {
+  text-align: center;
+  color: #111827;
+  text-decoration: none;
+  font-size: 14px;
+  min-width: 90px;
+  margin-right: 20px;
+  margin-left: 25px;
+}
+
+.rd-category-item .icon {
+  font-size: 26px;
+  margin-bottom: 4px;
+}
+
+.rd-category-item:hover {
+  color: #e42529;
+}
